@@ -1,0 +1,20 @@
+{
+  "name": "@a2p2a/plugin-desktop-win",
+  "version": "0.2.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "peerDependencies": {
+    "a2p2a-agents": ">=0.1.1"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "shen-plugin.json",
+    "worker.ps1"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tendQQ/a2p2a-plugin-desktop-win.git"
+  },
+  "private": false
+}
